@@ -102,10 +102,4 @@ The dashboard includes the following components:
   - Heatmap showing sales patterns across days of the week and hours of the day.
 
 
-
-## Dashboard
-
-https://github.com/user-attachments/assets/82ddf263-4026-4875-b754-b7196c77e3f6
-
-## License
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+<img width="1585" height="1015" alt="image" src="https://github.com/user-attachments/assets/f7ff98a3-354f-4194-8302-128285052839" />
